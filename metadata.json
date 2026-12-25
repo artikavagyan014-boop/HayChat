@@ -1,0 +1,6 @@
+{
+  "name": "HayChat",
+  "description": "Մինի սոցիալական ցանց՝ լուսանկարներով ու գրառումներով կիսվելու, խմբեր ստեղծելու և իրական ժամանակում չատով շփվելու համար։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
